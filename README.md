@@ -18,7 +18,7 @@ A responsive website built with **Bootstrap 5**.
 
 ## 🚀 Live Demo
 
-Add your GitHub Pages link here.
+https://syedaunaizaabid.github.io/iCoder/
 
 ## 🛠️ Technology Used
 
