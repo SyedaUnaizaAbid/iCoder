@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>iCoder - Heaven for Beginners</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous" />
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="bootstrap.html">iCoder</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" aria-current="page" href="bootstrap.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Topics
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item active" href="technology.html">Technology</a></li>
+                            <li><a class="dropdown-item" href="webdevelopment.html">Web Development</a></li>
+                            <li>
+                                <hr class="dropdown-divider" />
+                            </li>
+                            <li>
+                                <a class="dropdown-item" href="support.html">Support</a>
+                            </li>
+                            <li><a class="dropdown-item" href="writeforus.html">Write for us</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact Us</a>
+                    </li>
+                </ul>
+
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-outline-light" type="submit">
+                        Search
+                    </button>
+                </form>
+                <div class="mx-2">
+                    <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#loginModal">
+                        Login
+                    </button>
+                    <button type="button" class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#signupModal">
+                        SignUp
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Login Modal -->
+    <div class="modal fade" id="loginModal" tabindex="-1" aria-labelledby="loginModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Login to iCoder</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="exampleInputEmail1" class="form-label">Email address</label>
+                            <input type="email" class="form-control" id="exampleInputEmail1"
+                                aria-describedby="emailHelp">
+                            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputPassword1" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="exampleInputPassword1">
+                        </div>
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="exampleCheck1">
+                            <label class="form-check-label" for="exampleCheck1">Check me out</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Login</button>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sign Up Modal -->
+    <div class="modal fade" id="signupModal" tabindex="-1" aria-labelledby="signupModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Get an iCoder Account</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <div class="mb-3">
+                            <label for="exampleInputEmail1" class="form-label">Email address</label>
+                            <input type="email" class="form-control" id="exampleInputEmail1"
+                                aria-describedby="emailHelp">
+                            <div id="emailHelp" class="form-text">We'll never share your email with anyone else.</div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputPassword1" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="exampleInputPassword1">
+                        </div>
+                        <div class="mb-3">
+                            <label for="exampleInputPassword1" class="form-label">Confirm Password</label>
+                            <input type="password" class="form-control" id="cexampleInputPassword1">
+                        </div>
+                        <button type="submit" class="btn btn-primary">Create Account</button>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container my-5">
+        <h1 class="text-center fw-bold">Technology</h1>
+        <p class="text-center text-muted mb-5">
+            Explore the latest technologies shaping the future of innovation, software development, and digital
+            transformation.
+        </p>
+    </div>
+
+    <div class="container text-center">
+        <div class="row">
+
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNG9-R4AXsIneTrTJTPa20EqgPaC9E9E7VGdyuu_0ewc0KV6YakUPnvG8&s=10"
+                        class="card-img-top" style="height:280px; object-fit:cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">AI</h5>
+                        <p class="card-text">Discover how AI is transforming industries through automation, smart
+                            systems, and intelligent decision-making</p>
+                        <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#aiModal">Learn
+                            More</a>
+
+                        </a>
+                        <div class="modal fade" id="aiModal" tabindex="-1" aria-labelledby="aiModalLabel"
+                            aria-hidden="true">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+
+                                    <div class="modal-header">
+                                        <h5 class="modal-title" id="aiModalLabel">Artificial Intelligence</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                    </div>
+
+                                    <div class="modal-body">
+                                        <p><strong>Applications of AI:</strong></p>
+
+                                        <ul>
+                                            <li>Healthcare</li>
+                                            <li>Finance</li>
+                                            <li>Education</li>
+                                            <li>Chatbots</li>
+                                            <li>Self-driving Cars</li>
+                                            <li>Image Recognition</li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="modal-footer">
+                                        <button class="btn btn-secondary" data-bs-dismiss="modal">
+                                            Close
+                                        </button>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://plus.unsplash.com/premium_photo-1740363268539-cd9093c3b5d1?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Y2xvdWQlMjBjb21wdXRpbmclMjBzZXJ2aWNlc3xlbnwwfHwwfHx8MA%3D%3D"
+                        class="card-img-top" style="height:280px; object-fit:cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Cloud Computing</h5>
+                        <p class="card-text">Explore cloud platforms that provide scalable storage, secure services, and
+                            flexible computing resources worldwide.</p>
+                        <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#cloudModal">Learn
+                            More</a>
+                        </a>
+                        <div class="modal fade" id="cloudModal" tabindex="-1" aria-labelledby="cloudModalLabel"
+                            aria-hidden="true">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+
+                                    <div class="modal-header">
+                                        <h5 class="modal-title" id="cloudModalLabel">Cloud Computing</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                    </div>
+
+                                    <div class="modal-body">
+                                        <p><strong>Cloud Computing Services:</strong></p>
+
+                                        <ul>
+                                            <li>Cloud Storage</li>
+                                            <li>Virtual Machines</li>
+                                            <li>Web Hosting</li>
+                                            <li>Database Services</li>
+                                            <li>Cloud Security</li>
+                                            <li>Software as a Service (SaaS)</li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="modal-footer">
+                                        <button class="btn btn-secondary" data-bs-dismiss="modal">
+                                            Close
+                                        </button>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://plus.unsplash.com/premium_photo-1733317239304-a6bf462a2596?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8Y3liZXJzZWN1cml0eSUyMHNoaWVsZHxlbnwwfHwwfHx8MA%3D%3D"
+                        class="card-img-top" style="height:280px; object-fit:cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Cyber Security</h5>
+                        <p class="card-text">Learn how cybersecurity protects systems, networks, and sensitive data from
+                            evolving digital threats and attacks.</p>
+                        <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#cyberModal">Learn
+                            More</a>
+                        <div class="modal fade" id="cyberModal" tabindex="-1" aria-labelledby="cyberModalLabel"
+                            aria-hidden="true">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+
+                                    <div class="modal-header">
+                                        <h5 class="modal-title" id="cyberModalLabel">Cyber Security</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                    </div>
+
+                                    <div class="modal-body">
+                                        <p><strong>Cyber Security Topics:</strong></p>
+
+                                        <ul>
+                                            <li>Network Security</li>
+                                            <li>Ethical Hacking</li>
+                                            <li>Data Protection</li>
+                                            <li>Malware Prevention</li>
+                                            <li>Cyber Threats</li>
+                                            <li>Firewalls & Encryption</li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="modal-footer">
+                                        <button class="btn btn-secondary" data-bs-dismiss="modal">
+                                            Close
+                                        </button>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdXOtn9YETo-sOFPK1eq2-jfcnW6ZiSkOmj08ukDK5fcf3yxQD7bVY1ZaH&s=10"
+                        class="card-img-top" style="height:280px; object-fit:cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Machine Learning</h5>
+                        <p class="card-text">Understand how computers learn from data to make predictions, recognize
+                            patterns, and improve over time.</p>
+                        <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#mlModal">Learn
+                            More</a>
+                        <div class="modal fade" id="mlModal" tabindex="-1" aria-labelledby="mlModalLabel"
+                            aria-hidden="true">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+
+                                    <div class="modal-header">
+                                        <h5 class="modal-title" id="mlModalLabel">Machine Learning</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                    </div>
+
+                                    <div class="modal-body">
+                                        <p><strong>Machine Learning Concepts:</strong></p>
+
+                                        <ul>
+                                            <li>Supervised Learning</li>
+                                            <li>Unsupervised Learning</li>
+                                            <li>Deep Learning</li>
+                                            <li>Neural Networks</li>
+                                            <li>Predictive Analytics</li>
+                                            <li>Model Training</li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="modal-footer">
+                                        <button class="btn btn-secondary" data-bs-dismiss="modal">
+                                            Close
+                                        </button>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8ZGF0YXNjaWVuY2V8ZW58MHx8MHx8fDA%3D"
+                        class="card-img-top" style="height:280px; object-fit:cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Data Science</h5>
+                        <p class="card-text">Analyze complex data to uncover valuable insights, identify trends, and
+                            support smarter business and technology decisions.</p>
+                        <a href="#" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#dsModal">Learn
+                            More</a>
+                        <div class="modal fade" id="dsModal" tabindex="-1" aria-labelledby="dsModalLabel"
+                            aria-hidden="true">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+
+                                    <div class="modal-header">
+                                        <h5 class="modal-title" id="dsModalLabel">Data Science</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                    </div>
+
+                                    <div class="modal-body">
+                                        <p><strong>Data Science Skills:</strong></p>
+
+                                        <ul>
+                                            <li>Data Analysis</li>
+                                            <li>Python Programming</li>
+                                            <li>Statistics</li>
+                                            <li>Data Visualization</li>
+                                            <li>SQL & Databases</li>
+                                            <li>Business Intelligence</li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="modal-footer">
+                                        <button class="btn btn-secondary" data-bs-dismiss="modal">
+                                            Close
+                                        </button>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <div class="card h-100 shadow-sm">
+                    <img src="https://images.unsplash.com/photo-1643000867361-cd545336249b?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fGJsb2NrY2hhaW4lMjBuZXR3b3JrfGVufDB8fDB8fHww"
+                        class="card-img-top" style="height:280px; object-fit:cover;">
+                    <div class="card-body">
+                        <h5 class="card-title">Blockchain</h5>
+                        <p class="card-text">Discover the technology behind cryptocurrencies and secure digital
+                            transactions using decentralized networks.</p>
+                        <a href="#" class="btn btn-primary" data-bs-toggle="modal"
+                            data-bs-target="#blockchainModal">Learn More</a>
+                        <div class="modal fade" id="blockchainModal" tabindex="-1"
+                            aria-labelledby="blockchainModalLabel" aria-hidden="true">
+                            <div class="modal-dialog">
+                                <div class="modal-content">
+
+                                    <div class="modal-header">
+                                        <h5 class="modal-title" id="blockchainModalLabel">Blockchain</h5>
+                                        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                                    </div>
+
+                                    <div class="modal-body">
+                                        <p><strong>Blockchain Features:</strong></p>
+
+                                        <ul>
+                                            <li>Cryptocurrency</li>
+                                            <li>Smart Contracts</li>
+                                            <li>Digital Ledger</li>
+                                            <li>Decentralization</li>
+                                            <li>Secure Transactions</li>
+                                            <li>Distributed Networks</li>
+                                        </ul>
+                                    </div>
+
+                                    <div class="modal-footer">
+                                        <button class="btn btn-secondary" data-bs-dismiss="modal">
+                                            Close
+                                        </button>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="container my-5">
+    <p class="float-end"><a href="#top">Back to top</a></p>
+    <p>
+        © 2020-2021 iCoder, Inc. ·
+        <a href="privacy.html">Privacy</a> ·
+        <a href="terms.html">Terms</a>
+    </p>
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
